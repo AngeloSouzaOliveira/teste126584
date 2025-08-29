@@ -5,6 +5,4 @@ cotacao = e.Ticker("PETR4.SA")
 
 preco = cotacao.info['regularMarketPrice']
 
-print(f"O preço atual da ação PETR4.SA é: R$ {preco}")
-
-s
+print(f"O preço atual da ação PETR4.SA é: R$ {preco} ")
