@@ -7,4 +7,4 @@ preco = cotacao.info['regularMarketPrice']
 
 print(f"O preço atual da ação PETR4.SA é: R$ {preco}")
 
-print("Programa finalizado")
+s
